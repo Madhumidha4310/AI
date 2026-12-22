@@ -1,0 +1,2 @@
+import{i as t,j as r}from"./index-CO9sav7T.js";import{G as a,d as o}from"./ThemeContext-BmaJOO3S.js";import{K as m}from"./pluginGlobals-BUTOnU_p.js";function c({total:e,currency:i}){const s=t._({id:"A6C0pv"});return r.jsxs(a,{gap:"xs",children:[r.jsx(o,{size:"sm",c:"dimmed",children:s}),r.jsx(o,{component:"output",size:"lg",fw:700,"aria-label":s,children:m(e,{currency:i})??"-"})]})}export{c as O};
+//# sourceMappingURL=OrderTotal-CTz1DUgD.js.map

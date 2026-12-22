@@ -1,0 +1,2 @@
+import{j as r}from"./index-CO9sav7T.js";import{P as a,G as i,z as e,ab as o}from"./ThemeContext-BmaJOO3S.js";import{c1 as t}from"./pluginGlobals-BUTOnU_p.js";function c({tags:s}){return!s||s.length===0?null:r.jsx(a,{p:"xs",shadow:"xs",withBorder:!0,children:r.jsxs(i,{gap:"xs",children:[r.jsx(e,{size:"sm",variant:"transparent",children:r.jsx(t,{})}),s.map(n=>r.jsx(o,{variant:"outline",size:"sm",children:n},n))]})})}export{c as T};
+//# sourceMappingURL=TagsList-DWTUGjzt.js.map

@@ -1,0 +1,2 @@
+import{j as i,i as e}from"./index-CO9sav7T.js";import{D as a}from"./Details-DDvTRIk9.js";function l({instance:t}){return i.jsx(a,{item:t,fields:[{type:"text",name:"name",label:e._({id:"6YtxFj"}),copy:!0},{type:"text",name:"description",label:e._({id:"Nu4oKW"})},{type:"number",name:"location_count",label:e._({id:"1eBWAw"}),icon:"location"}]})}export{l as L};
+//# sourceMappingURL=LocationTypeDetailsPanel-DhWtrReY.js.map

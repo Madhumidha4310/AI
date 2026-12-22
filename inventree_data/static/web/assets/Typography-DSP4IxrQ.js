@@ -1,0 +1,2 @@
+import{h as u,u as h,j as g,B as i}from"./ThemeContext-BmaJOO3S.js";import{j as T}from"./index-CO9sav7T.js";var a={root:"m_d08caa0"};const o=u(t=>{const s=h("Typography",null,t),{classNames:e,className:r,style:p,styles:y,unstyled:l,attributes:m,...c}=s,n=g({name:"Typography",classes:a,props:s,className:r,style:p,classNames:e,styles:y,unstyled:l,attributes:m});return T.jsx(i,{...n("root"),...c})});o.classes=a;o.displayName="@mantine/core/Typography";export{o as T};
+//# sourceMappingURL=Typography-DSP4IxrQ.js.map

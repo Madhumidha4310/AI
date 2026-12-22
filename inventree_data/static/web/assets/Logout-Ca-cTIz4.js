@@ -1,0 +1,2 @@
+import{r as o,W as r,j as e}from"./index-CO9sav7T.js";import{Wrapper as a}from"./Layout-DKpU0S1l.js";import{b as i}from"./index-1aBEoz41.js";import"./ThemeContext-BmaJOO3S.js";import"./Container-a8p5pXMO.js";import"./BackgroundImage-Dq34-0fT.js";function n(){const t=i();return o.useEffect(()=>{r(t)},[]),e.jsx(a,{titleText:"Logging out",loader:!0})}export{n as default};
+//# sourceMappingURL=Logout-Ca-cTIz4.js.map

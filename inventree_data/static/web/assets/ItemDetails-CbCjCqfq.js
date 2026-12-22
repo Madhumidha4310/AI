@@ -1,0 +1,2 @@
+import{r as o,j as i}from"./index-CO9sav7T.js";import{P as m}from"./ThemeContext-BmaJOO3S.js";import{S as n}from"./pluginGlobals-BUTOnU_p.js";import{D as p}from"./Details-DDvTRIk9.js";function f({children:a,tables:r}){const t=o.useMemo(()=>r?.filter(s=>s.fields.some(e=>!e.hidden))??[],[r]);return i.jsx(m,{p:"xs",children:i.jsxs(n,{cols:{base:1,"900px":2},type:"container",spacing:"xs",verticalSpacing:"xs",children:[a,t.map(s=>i.jsx(p,{...s},s.fields.map(e=>e.name).join(",")))]})})}export{f as I};
+//# sourceMappingURL=ItemDetails-CbCjCqfq.js.map

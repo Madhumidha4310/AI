@@ -1,0 +1,2 @@
+import{h as n,u as o}from"./ThemeContext-BmaJOO3S.js";import{a as t}from"./InputBase-DaZykfQn.js";import{j as r}from"./index-CO9sav7T.js";const s=n(p=>{const e=o(["Input","InputWrapper","TextInput"],null,p);return r.jsx(t,{component:"input",...e,__staticSelector:"TextInput"})});s.classes=t.classes;s.displayName="@mantine/core/TextInput";export{s as T};
+//# sourceMappingURL=TextInput-C_-WwD-L.js.map

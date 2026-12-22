@@ -1,0 +1,2 @@
+import{j as r,i as o}from"./index-CO9sav7T.js";import{E as t}from"./GenericErrorPage-ty19L7eF.js";import"./ThemeContext-BmaJOO3S.js";import"./Card-CDtfmuws.js";import"./Container-a8p5pXMO.js";import"./index-1aBEoz41.js";import"./IconArrowBack-DgQooGxm.js";function u(){return r.jsx(t,{title:o._({id:"boJlGf"}),message:o._({id:"CcD0eu"})})}export{u as default};
+//# sourceMappingURL=NotFound-D1onaS0u.js.map

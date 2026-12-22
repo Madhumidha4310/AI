@@ -1,0 +1,2 @@
+import{j as r}from"./index-CO9sav7T.js";import{T as e}from"./Tour-CcNOtOPK.js";import"./ThemeContext-BmaJOO3S.js";function s({active:i,onClose:o,steps:n}){return r.jsx(e,{active:i,onClose:o,zIndex:10002,children:n.map(t=>r.jsx(e.Step,{target:`#${t.target}`,title:t.title,onStepOpen:t.action_before,children:t.description},t.target))})}export{s as default};
+//# sourceMappingURL=FirstUseTourView-DC0syOsL.js.map
