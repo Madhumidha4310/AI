@@ -1,0 +1,28 @@
+
+import OpenAI from "openai";
+import "dotenv/config";
+
+export const client = new OpenAI({
+  baseURL: "https://generativelanguage.googleapis.com/v1beta/openai/",
+  apiKey: process.env.GEMINI_API_KEY,
+});
+
+export async function callModel(
+  model: string,
+  prompt: string
+): Promise<string> {
+  const response = await client.chat.completions.create({
+    model,
+    max_tokens: 64,
+    messages: [
+      {
+        role: "system",
+        content:
+          "Answer as briefly as possible. One word or number if you can. No punctuation.",
+      },
+      { role: "user", content: prompt },
+    ],
+  });
+
+  return response.choices[0].message.content?.trim() ?? "";
+}
