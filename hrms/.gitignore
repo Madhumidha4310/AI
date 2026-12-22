@@ -1,3 +1,6 @@
+cd /workspaces/AI
+
+cat > hrms/.gitignore <<'EOF'
 .DS_Store
 *.pyc
 *.egg-info
@@ -21,3 +24,8 @@ hrms/public/frontend
 hrms/www/hrms.html
 hrms/public/roster
 hrms/www/roster.html
+
+# HRMS backup folders
+/hrms-backups/
+/hrms/hrms-backups/
+EOF
