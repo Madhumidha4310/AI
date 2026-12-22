@@ -1,0 +1,20 @@
+// Copyright (c) 2015, Frappe Technologies Pvt. Ltd. and Contributors
+// License: GNU General Public License v3. See license.txt
+
+frappe.views.calendar["Training Event"] = {
+	field_map: {
+		start: "start_time",
+		end: "end_time",
+		id: "name",
+		title: "event_name",
+		allDay: "allDay",
+	},
+	gantt: true,
+	gantt_statuses: {
+		field: "event_status",
+		done: ["Completed"],
+		stopped: ["Cancelled"],
+		never_late: true,
+	},
+	get_events_method: "frappe.desk.calendar.get_events",
+};
